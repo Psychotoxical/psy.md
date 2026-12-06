@@ -196,7 +196,7 @@ select {
 .btn {
   height: 28px;
   padding: 0 11px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-field);
   border-radius: var(--radius);
   background: var(--btn-bg);
   color: var(--fg);
@@ -390,7 +390,7 @@ select {
 
 .views {
   display: inline-flex;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-field);
   border-radius: var(--radius);
   overflow: hidden;
   flex: none;
@@ -405,7 +405,7 @@ select {
   font-size: 12.5px;
 }
 .views button + button {
-  border-left: 1px solid var(--line-strong);
+  border-left: 1px solid var(--line-field);
 }
 .views button:hover {
   color: var(--fg);
@@ -826,7 +826,7 @@ dialog.dialog::backdrop {
 }
 .segmented {
   display: inline-flex;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-field);
   border-radius: var(--radius);
   overflow: hidden;
   width: fit-content;
@@ -838,7 +838,7 @@ dialog.dialog::backdrop {
   color: var(--fg-2);
 }
 .segmented label + label {
-  border-left: 1px solid var(--line-strong);
+  border-left: 1px solid var(--line-field);
 }
 .segmented input {
   position: absolute;
@@ -859,7 +859,7 @@ dialog.dialog::backdrop {
 .settings select {
   height: 28px;
   padding: 0 8px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-field);
   border-radius: var(--radius);
   background: var(--bg);
   width: fit-content;
@@ -906,7 +906,7 @@ dialog.dialog::backdrop {
   height: 28px;
   padding: 0 2px 0 8px;
   background: var(--bg);
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-field);
   border-radius: var(--radius);
 }
 .app[data-finding] .head-section {
