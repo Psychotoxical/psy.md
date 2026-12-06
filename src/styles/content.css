@@ -213,7 +213,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-field);
   border-radius: var(--radius);
   background: var(--bg-raised);
   color: var(--fg-2);

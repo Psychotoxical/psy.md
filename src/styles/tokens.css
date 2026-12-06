@@ -44,6 +44,8 @@
   --hit-current: var(--ctp-yellow);
   --hit-current-fg: var(--ctp-crust);
   --btn-bg: var(--ctp-surface0);
+  /* Edge of fields and controls: 3:1 on every surface (WCAG 1.4.11) */
+  --line-field: var(--ctp-overlay1);
   --btn-hover: var(--ctp-surface1);
   --tint: rgb(137 180 250 / 0.1);
   --scrim: rgb(17 17 27 / 0.55);
@@ -106,6 +108,8 @@
   --hit-current: rgb(223 142 29 / 0.4);
   --hit-current-fg: var(--ctp-text);
   --btn-bg: var(--ctp-base);
+  /* subtext0, not overlay1: overlay1 reaches only 2.3:1 on crust */
+  --line-field: var(--ctp-subtext0);
   --btn-hover: var(--ctp-crust);
   --tint: rgb(30 102 245 / 0.08);
   --scrim: rgb(76 79 105 / 0.35);
